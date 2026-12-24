@@ -16,7 +16,7 @@
 ## About these projects
 
 - **14 projects** in Python, JavaScript and TypeScript, 8 of them ready to try in the browser
-- **125 automated tests** across the projects
+- **127 automated tests** across the projects
 - Arabic and English interfaces
 - Most of the apps have no server, so what you enter stays on your device
 

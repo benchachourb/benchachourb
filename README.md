@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=f4f1e8&height=210&section=header&text=benchachourb&fontSize=58&fontColor=1c2130&fontAlignY=36&desc=Web%20apps%20and%20Python%20tools&descSize=18&descAlignY=58" width="100%" alt="benchachourb">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=e2f0e8&height=210&section=header&text=benchachourb&fontSize=58&fontColor=14211b&fontAlignY=36&desc=Web%20apps%20and%20Python%20tools&descSize=18&descAlignY=58" width="100%" alt="benchachourb">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4B6FE0&center=true&vCenter=true&width=640&lines=Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL;React+%C2%B7+TypeScript+%C2%B7+JavaScript;Private%2C+offline-first+web+apps;Arabic+and+English+interfaces" alt="Python, FastAPI, PostgreSQL, React, TypeScript, JavaScript">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2f9e70&center=true&vCenter=true&width=640&lines=Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL;React+%C2%B7+TypeScript+%C2%B7+JavaScript;Private%2C+offline-first+web+apps;Arabic+and+English+interfaces" alt="Python, FastAPI, PostgreSQL, React, TypeScript, JavaScript">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f45b8?style=for-the-badge&logo=githubpages&logoColor=white)](https://benchachourb.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-1c2130?style=for-the-badge&logo=github&logoColor=white)](https://github.com/benchachourb)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d6847?style=for-the-badge&logo=githubpages&logoColor=white)](https://benchachourb.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-14211b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/benchachourb)
 
-<img src="https://komarev.com/ghpvc/?username=benchachourb&style=flat-square&color=1f45b8&label=Profile+views" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=benchachourb&style=flat-square&color=0d6847&label=Profile+views" alt="Profile views">
 
 </div>
 
@@ -42,7 +42,7 @@
 
 <img src="https://skillicons.dev/icons?i=docker,githubactions,git&theme=dark" alt="Docker, GitHub Actions, Git">
 
-![Playwright](https://img.shields.io/badge/Playwright-1f45b8?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-1f45b8?style=flat-square&logo=pytest&logoColor=white) ![Render](https://img.shields.io/badge/Render-1c2130?style=flat-square&logo=render&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-17368f?style=flat-square&logo=pwa&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-0d6847?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-0d6847?style=flat-square&logo=pytest&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-17368f?style=flat-square&logo=pwa&logoColor=white)
 
 </div>
 
@@ -63,7 +63,7 @@
 | **Impact** | Sales, stock, customer credit, invoices and profit on one screen, in three languages |
 | **Repository** | [Demo](https://benchachourb.github.io/mizan/) · [Code](https://github.com/benchachourb/mizan) |
 
-Many shops keep sales and credit in a notebook. Mizan replaces it. The demo runs on a free server, so the first visit can take about a minute.
+Many shops keep sales and credit in a notebook. Mizan replaces it. It works with a USB or Bluetooth barcode reader. The demo runs inside the browser, so the first visit downloads about 12 MB.
 
 </details>
 
@@ -162,7 +162,7 @@ It brings letter variants and prefixes to a common form, then ranks the results.
 
 <div align="center">
 
-[![All projects](https://img.shields.io/badge/See%20all%2014%20projects-1f45b8?style=for-the-badge)](https://benchachourb.github.io/#projects)
+[![All projects](https://img.shields.io/badge/See%20all%2014%20projects-0d6847?style=for-the-badge)](https://benchachourb.github.io/#projects)
 
 </div>
 
@@ -172,8 +172,8 @@ It brings letter variants and prefixes to a common form, then ranks the results.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=benchachourb&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=4b6fe0&text_color=808693" height="165" alt="Top languages">
-<img src="https://streak-stats.demolab.com?user=benchachourb&hide_border=true&background=00000000&ring=4B6FE0&fire=C4453A&currStreakLabel=4B6FE0&currStreakNum=4B6FE0&sideNums=4B6FE0&sideLabels=808693&dates=808693&stroke=4B6FE0" height="165" alt="Contribution streak">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=benchachourb&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=2f9e70&text_color=808693" height="165" alt="Top languages">
+<img src="https://streak-stats.demolab.com?user=benchachourb&hide_border=true&background=00000000&ring=2f9e70&fire=E0A526&currStreakLabel=2f9e70&currStreakNum=2f9e70&sideNums=2f9e70&sideLabels=808693&dates=808693&stroke=2f9e70" height="165" alt="Contribution streak">
 
 <img src="https://raw.githubusercontent.com/benchachourb/benchachourb/output/snake.svg" width="100%" alt="Contribution snake">
 
@@ -185,9 +185,9 @@ It brings letter variants and prefixes to a common form, then ranks the results.
 
 ## Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f45b8?style=for-the-badge&logo=githubpages&logoColor=white)](https://benchachourb.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-1c2130?style=for-the-badge&logo=github&logoColor=white)](https://github.com/benchachourb)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d6847?style=for-the-badge&logo=githubpages&logoColor=white)](https://benchachourb.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-14211b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/benchachourb)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=f4f1e8&height=120&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=e2f0e8&height=120&section=footer" width="100%" alt="">
 
 </div>

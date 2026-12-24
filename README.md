@@ -18,7 +18,7 @@
 I build platforms and tools in Python and JavaScript, in Arabic and English. I start from a problem people know, then build the simplest thing that solves it well.
 
 - **12 projects**, 8 of them ready to try in the browser
-- **68 automated tests**, plus full runs in a real browser
+- **71 automated tests**, plus full runs in a real browser
 - **Private by design**: most of my apps have no server, so your data stays on your device
 
 **Open to:** feedback, ideas and collaboration on useful tools.
@@ -87,14 +87,14 @@ It finds the sheet in the photo, straightens it with a perspective transform and
 </details>
 
 <details>
-<summary><b>Raji</b> · turns a lesson into cards you review before you forget</summary>
+<summary><b>Raji</b> · turns photos of a lesson into cards and quizzes you review before you forget</summary>
 <br>
 
 | | |
 |---|---|
-| **Stack** | JavaScript, SM-2 spaced repetition, PWA |
+| **Stack** | JavaScript, SM-2 spaced repetition, Tesseract (WebAssembly), PWA |
 | **Scale** | Lessons in Arabic, French and English |
-| **Security** | No account and no server |
+| **Security** | No account and no server. Photos are read on the phone |
 | **Impact** | Spreads revision over days and respects the exam date |
 | **Repository** | [Open](https://benchachourb.github.io/apps/raji/) · [Code](https://github.com/benchachourb/benchachourb.github.io/tree/main/apps/raji) |
 

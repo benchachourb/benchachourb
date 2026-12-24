@@ -15,8 +15,8 @@
 
 ## About these projects
 
-- **12 projects** in Python, JavaScript and TypeScript, 8 of them ready to try in the browser
-- **98 automated tests** across the projects
+- **13 projects** in Python, JavaScript and TypeScript, 8 of them ready to try in the browser
+- **104 automated tests** across the projects
 - Arabic and English interfaces
 - Most of the apps have no server, so what you enter stays on your device
 
@@ -116,6 +116,21 @@ If the person holding the list moves a friend to the top, the other phones show 
 </details>
 
 <details>
+<summary><b>Miraa</b> · finds Arabic bugs on web pages</summary>
+<br>
+
+| | |
+|---|---|
+| **Stack** | JavaScript, Node, Playwright |
+| **Impact** | Shows phone numbers drawn backwards, sideways scrolling and wrong direction, with a picture of each |
+| **Testing** | Runs in CI and fails the build on errors |
+| **Repository** | [Code](https://github.com/benchachourb/miraa) |
+
+It compares where each character is drawn with the order it was written, so it reports what a reader sees.
+
+</details>
+
+<details>
 <summary><b>Kashaf</b> · an Arabic search engine from scratch</summary>
 <br>
 
@@ -131,7 +146,7 @@ It brings letter variants and prefixes to a common form, then ranks the results.
 
 <div align="center">
 
-[![All projects](https://img.shields.io/badge/See%20all%2012%20projects-1f45b8?style=for-the-badge)](https://benchachourb.github.io/#projects)
+[![All projects](https://img.shields.io/badge/See%20all%2013%20projects-1f45b8?style=for-the-badge)](https://benchachourb.github.io/#projects)
 
 </div>
 

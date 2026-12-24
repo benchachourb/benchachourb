@@ -16,7 +16,7 @@
 ## About these projects
 
 - **12 projects** in Python, JavaScript and TypeScript, 8 of them ready to try in the browser
-- **90 automated tests** across the projects
+- **91 automated tests** across the projects
 - Arabic and English interfaces
 - Most of the apps have no server, so what you enter stays on your device
 
@@ -90,7 +90,7 @@ It finds the sheet in the photo, straightens it with a perspective transform and
 | | |
 |---|---|
 | **Stack** | JavaScript, SM-2 spaced repetition, Tesseract and KHATT (WebAssembly), PWA |
-| **Scale** | Lessons in Arabic, French and English, and 91 kinds of exercises for first-year computer science |
+| **Scale** | Lessons in Arabic, French and English, and 92 kinds of exercises for first-year computer science |
 | **Security** | No account and no server. Photos are read on the phone. Dictation uses the browser's speech service |
 | **Impact** | Spreads revision over days and respects the exam date |
 | **Repository** | [Open](https://benchachourb.github.io/apps/raji/) · [Code](https://github.com/benchachourb/benchachourb.github.io/tree/main/apps/raji) |

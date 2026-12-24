@@ -15,8 +15,8 @@
 
 ## About these projects
 
-- **13 projects** in Python, JavaScript and TypeScript, 8 of them ready to try in the browser
-- **104 automated tests** across the projects
+- **14 projects** in Python, JavaScript and TypeScript, 8 of them ready to try in the browser
+- **123 automated tests** across the projects
 - Arabic and English interfaces
 - Most of the apps have no server, so what you enter stays on your device
 
@@ -116,6 +116,22 @@ If the person holding the list moves a friend to the top, the other phones show 
 </details>
 
 <details>
+<summary><b>CodeContext</b> · why a function is written that way, and what breaks if you change it</summary>
+<br>
+
+| | |
+|---|---|
+| **Stack** | JavaScript, Node, Git, VS Code extension API |
+| **Performance** | Analyses the 530 files of Zod in about 250 ms, then 20 ms from its cache |
+| **Security** | No dependencies, and the code never leaves the computer |
+| **Testing** | 19 tests, run by GitHub Actions on Linux and Windows |
+| **Repository** | [Code](https://github.com/benchachourb/codecontext) |
+
+It follows one function through Git history and shows the reason for each change, then the files and tests that depend on it.
+
+</details>
+
+<details>
 <summary><b>Miraa</b> · finds Arabic bugs on web pages</summary>
 <br>
 
@@ -146,7 +162,7 @@ It brings letter variants and prefixes to a common form, then ranks the results.
 
 <div align="center">
 
-[![All projects](https://img.shields.io/badge/See%20all%2013%20projects-1f45b8?style=for-the-badge)](https://benchachourb.github.io/#projects)
+[![All projects](https://img.shields.io/badge/See%20all%2014%20projects-1f45b8?style=for-the-badge)](https://benchachourb.github.io/#projects)
 
 </div>
 

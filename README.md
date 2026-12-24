@@ -61,7 +61,7 @@
 | **Security** | Each shop is isolated from the others. Separate access for cashier, manager and owner |
 | **Testing** | 35 server tests and a full browser test, run by GitHub Actions |
 | **Impact** | Sales, stock, customer credit, invoices and profit on one screen, in three languages |
-| **Repository** | [Demo](https://mizan-demo-ydcu.onrender.com) · [Code](https://github.com/benchachourb/mizan) |
+| **Repository** | [Demo](https://benchachourb.github.io/mizan/) · [Code](https://github.com/benchachourb/mizan) |
 
 Many shops keep sales and credit in a notebook. Mizan replaces it. The demo runs on a free server, so the first visit can take about a minute.
 

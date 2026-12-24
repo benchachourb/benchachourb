@@ -77,7 +77,7 @@ Many shops keep sales and credit in a notebook. Mizan replaces it. The demo runs
 | **Performance** | Searches for the best quality that fits the limit |
 | **Security** | Documents never leave the phone. The file does not contain the place or the device |
 | **Impact** | For applications and visa files that ask for one small PDF |
-| **Repository** | [Open](https://benchachourb.github.io/apps/milaffi/) · [Code](https://github.com/benchachourb/benchachourb.github.io/tree/main/apps/milaffi) |
+| **Repository** | [Open](https://benchachourb.github.io/milaffi/) · [Code](https://github.com/benchachourb/milaffi) |
 
 It finds the sheet in the photo, straightens it with a perspective transform and removes shadows.
 
@@ -109,7 +109,7 @@ Cards are made with language rules, not AI, and the student checks them before s
 | **Security** | Each person’s seal depends on everything written before them, so a changed order is visible |
 | **Performance** | Works offline after the first visit |
 | **Impact** | For waiting lists written on paper outside offices |
-| **Repository** | [Open](https://benchachourb.github.io/apps/dala/) · [Code](https://github.com/benchachourb/benchachourb.github.io/tree/main/apps/dala) |
+| **Repository** | [Open](https://benchachourb.github.io/dala/) · [Code](https://github.com/benchachourb/dala) |
 
 If the person holding the list moves a friend to the top, the other phones show the first difference.
 
@@ -123,7 +123,7 @@ If the person holding the list moves a friend to the top, the other phones show 
 |---|---|
 | **Stack** | Python, BM25, no external library |
 | **Impact** | Finds words despite Arabic spelling differences |
-| **Repository** | [Code](https://github.com/benchachourb/benchachourb.github.io/tree/main/projects/kashaf) |
+| **Repository** | [Code](https://github.com/benchachourb/kashaf) |
 
 It brings letter variants and prefixes to a common form, then ranks the results.
 

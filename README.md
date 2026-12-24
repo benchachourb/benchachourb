@@ -93,7 +93,7 @@ It finds the sheet in the photo, straightens it with a perspective transform and
 | **Scale** | Lessons in Arabic, French and English, and 92 kinds of exercises for first-year computer science |
 | **Security** | No account and no server. Photos are read on the phone. Dictation uses the browser's speech service |
 | **Impact** | Spreads revision over days and respects the exam date |
-| **Repository** | [Open](https://benchachourb.github.io/apps/raji/) · [Code](https://github.com/benchachourb/benchachourb.github.io/tree/main/apps/raji) |
+| **Repository** | [Open](https://benchachourb.github.io/raji/) · [Code](https://github.com/benchachourb/raji) |
 
 Cards are made with language rules, not AI, and the student checks them before saving. It also makes first-year exercises in computer structure, algorithms, analysis and algebra, with step-by-step solutions.
 

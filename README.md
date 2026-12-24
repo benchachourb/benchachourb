@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0913,50:4c1d95,100:4f46e5&height=210&section=header&text=benchachourb&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Apps%20that%20solve%20real%20problems&descSize=18&descAlignY=58" width="100%" alt="benchachourb">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0913,50:4c1d95,100:4f46e5&height=210&section=header&text=benchachourb&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Web%20apps%20and%20Python%20tools&descSize=18&descAlignY=58" width="100%" alt="benchachourb">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Python+%C2%B7+FastAPI+%C2%B7+PostgreSQL;React+%C2%B7+TypeScript+%C2%B7+JavaScript;Private%2C+offline-first+web+apps;Arabic+and+English+interfaces" alt="Python, FastAPI, PostgreSQL, React, TypeScript, JavaScript">
 
@@ -13,19 +13,16 @@
 
 ---
 
-## About
+## About these projects
 
-I build platforms and tools in Python and JavaScript, in Arabic and English. I start from a problem people know, then build the simplest thing that solves it well.
-
-- **12 projects**, 8 of them ready to try in the browser
-- **71 automated tests**, plus full runs in a real browser
-- **Private by design**: most of my apps have no server, so your data stays on your device
-
-**Open to:** feedback, ideas and collaboration on useful tools.
+- **12 projects** in Python, JavaScript and TypeScript, 8 of them ready to try in the browser
+- **71 automated tests** across the projects
+- Arabic and English interfaces
+- Most of the apps have no server, so what you enter stays on your device
 
 ---
 
-## Tech stack
+## Used in these projects
 
 <div align="center">
 
@@ -51,7 +48,7 @@ I build platforms and tools in Python and JavaScript, in Arabic and English. I s
 
 ---
 
-## Featured projects
+## Projects
 
 <details open>
 <summary><b>Mizan</b> · runs a whole shop</summary>
@@ -153,24 +150,12 @@ It brings letter variants and prefixes to a common form, then ranks the results.
 
 ---
 
-## Current focus
-
-```yaml
-building:  useful web apps that keep data on the device
-improving: Mizan, and document detection in Milaffi
-open_to:   feedback, ideas and collaboration
-```
-
----
-
 <div align="center">
 
 ## Connect
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=githubpages&logoColor=white)](https://benchachourb.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/benchachourb)
-
-*Build the simplest thing that solves the problem well.*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:4c1d95,100:0a0913&height=120&section=footer" width="100%" alt="">
 

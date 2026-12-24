@@ -125,7 +125,7 @@ If the person holding the list moves a friend to the top, the other phones show 
 | **Performance** | Analyses the 530 files of Zod in about 250 ms, then 20 ms from its cache |
 | **Security** | No dependencies, and the code never leaves the computer |
 | **Testing** | 19 tests, run by GitHub Actions on Linux and Windows |
-| **Repository** | [Code](https://github.com/benchachourb/codecontext) |
+| **Repository** | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=benchachourb.codecontext-vscode) · [Code](https://github.com/benchachourb/codecontext) |
 
 It follows one function through Git history and shows the reason for each change, then the files and tests that depend on it.
 

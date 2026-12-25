@@ -16,7 +16,7 @@
 ## About these projects
 
 - **14 projects** in Python, JavaScript and TypeScript, 8 of them ready to try in the browser
-- **127 automated tests** across the projects
+- **137 automated tests** across the projects
 - Arabic and English interfaces
 - Most of the apps have no server, so what you enter stays on your device
 
@@ -59,11 +59,11 @@
 | **Stack** | Python, FastAPI, SQLAlchemy, PostgreSQL, React, TypeScript, Docker |
 | **Reliability** | 12 simultaneous sales of 5 units: exactly 5 succeed. A lost connection never records a sale twice |
 | **Security** | Each shop is isolated from the others. Separate access for cashier, manager and owner |
-| **Testing** | 35 server tests and a full browser test, run by GitHub Actions |
+| **Testing** | 45 server tests and a full browser test, run by GitHub Actions |
 | **Impact** | Sales, stock, customer credit, invoices and profit on one screen, in three languages |
-| **Repository** | [Demo](https://benchachourb.github.io/mizan/) · [Code](https://github.com/benchachourb/mizan) |
+| **Repository** | [Demo](https://mizan-phi-two.vercel.app/) · [Code](https://github.com/benchachourb/mizan) |
 
-Many shops keep sales and credit in a notebook. Mizan replaces it. It works with a USB or Bluetooth barcode reader. The demo runs inside the browser, so the first visit downloads about 12 MB.
+Many shops keep sales and credit in a notebook. Mizan replaces it. The whole staff works on one database, and barcodes are read with a USB or Bluetooth reader or the phone's camera. *Look around a sample shop* on the first page opens one with made-up data.
 
 </details>
 
